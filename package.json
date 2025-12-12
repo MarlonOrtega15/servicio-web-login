@@ -1,0 +1,14 @@
+{
+  "name": "api-auth-ejemplo",
+  "version": "1.0.0",
+  "description": "Servicio web de registro e inicio de sesión (ejemplo para evidencia GA7-220501096-AA5-EV01)",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.0",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.0"
+  }
+}
